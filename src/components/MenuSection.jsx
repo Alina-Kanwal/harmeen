@@ -6,7 +6,7 @@ import { useCart } from "@/context/CartContext";
 
 const menuItems = [
   { id: 1, name: "Signature Grilled Kabab", description: "Tender, juicy, and perfectly spiced, slow-grilled over charcoal.", price: 1450, image: "/images/menu1.jpg", category: "BBQ" },
-  { id: 2, name: "Harmain Special Karahi", description: "Authentic traditional karahi made with premium ingredients and fresh spices.", price: 2200, image: "/images/menu2.jpg", category: "Mains" },
+  { id: 2, name: "Harmeen Special Karahi", description: "Authentic traditional karahi made with premium ingredients and fresh spices.", price: 2200, image: "/images/menu2.jpg", category: "Mains" },
   { id: 3, name: "Sizzling Steak Platter", description: "Premium cut beef steak served with seasonal veggies and mashed potatoes.", price: 3500, image: "/images/menu3.jpg", category: "Mains" },
   { id: 4, name: "Crispy Fried Prawns", description: "Golden fried prawns served with our signature zesty dipping sauce.", price: 1800, image: "/images/menu4.jpg", category: "Starters" },
   { id: 5, name: "Royal Mocktail Delight", description: "A refreshing blend of tropical fruits with a hint of mint.", price: 650, image: "/images/menu5.jpg", category: "Drinks" },

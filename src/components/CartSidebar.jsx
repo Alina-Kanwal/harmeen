@@ -21,7 +21,7 @@ export default function CartSidebar() {
     // Prepare WhatsApp Message
     const orderItems = cart.map(item => `${item.quantity}x ${item.name} (Rs. ${item.price * item.quantity})`).join('\n');
     
-    const message = `*New Order - Harmain Green Tree*\n\n*Customer Details:*\nName: ${formData.name}\nPhone: ${formData.phone}\nAddress: ${formData.address}\n\n*Order Items:*\n${orderItems}\n\n*Total Amount:* Rs. ${cartTotal}\n\n_Payment Method: Cash on Delivery_`;
+    const message = `*New Order - Harmeen Green Tree Restuarants*\n\n*Customer Details:*\nName: ${formData.name}\nPhone: ${formData.phone}\nAddress: ${formData.address}\n\n*Order Items:*\n${orderItems}\n\n*Total Amount:* Rs. ${cartTotal}\n\n_Payment Method: Cash on Delivery_`;
     
     const whatsappUrl = `https://wa.me/03340236361?text=${encodeURIComponent(message)}`;
 
@@ -92,7 +92,7 @@ export default function CartSidebar() {
                   </div>
                   <h3 className="text-2xl font-serif text-brand-gold mb-2">Order Received!</h3>
                   <p className="text-brand-light/70">
-                    Thank you for ordering with Harmain Green Tree. We will contact you shortly.
+                    Thank you for ordering with Harmeen Green Tree Restuarants. We will contact you shortly.
                   </p>
                 </div>
               ) : isCheckout ? (

@@ -14,7 +14,7 @@ export default function Footer() {
             <a href="#home" className="inline-block mb-6 group">
               <img 
                 src="/images/logo.jpg" 
-                alt="Harmain Green Tree" 
+                alt="Harmeen Green Tree Restuarants" 
                 className="h-20 md:h-24 w-auto object-contain transition-transform duration-300 group-hover:scale-105" 
               />
             </a>
@@ -93,7 +93,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-brand-gold/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-brand-light/40 uppercase tracking-widest">
-          <p>&copy; {new Date().getFullYear()} Harmain Green Tree. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Harmeen Green Tree Restuarants. All rights reserved.</p>
           <div className="flex gap-4">
             <a href="#" className="hover:text-brand-gold transition-colors">Privacy Policy</a>
             <a href="#" className="hover:text-brand-gold transition-colors">Terms of Service</a>

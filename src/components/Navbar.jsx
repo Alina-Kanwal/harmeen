@@ -40,7 +40,7 @@ export default function Navbar() {
           <a href="#home" className="flex items-center group">
             <img 
               src="/images/logo.jpg" 
-              alt="Harmain Green Tree" 
+              alt="Harmeen Green Tree Restuarants" 
               className="h-16 md:h-20 w-auto object-contain transition-transform duration-300 group-hover:scale-105" 
             />
           </a>

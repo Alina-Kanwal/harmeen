@@ -13,7 +13,7 @@ const playfair = Playfair_Display({
 });
 
 export const metadata = {
-  title: "Harmain Green Tree Restaurant | حرمین گرین ٹری ریسٹورنٹ",
+  title: "Harmeen Green Tree Restuarants | حرمین گرین ٹری ریسٹورنٹ",
   description: "High-end cinematic and luxurious dining experience.",
 };
 

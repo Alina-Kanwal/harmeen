@@ -48,7 +48,7 @@ export default function AboutSection() {
             </h2>
             
             <p className="text-brand-light/70 mb-6 leading-relaxed font-light text-lg">
-              Welcome to Harmain Green Tree Restaurant, where culinary excellence meets natural tranquility. 
+              Welcome to Harmeen Green Tree Restuarants, where culinary excellence meets natural tranquility. 
               Our chefs craft each dish with passion, blending traditional flavors with modern innovation to create an unforgettable dining experience.
             </p>
             

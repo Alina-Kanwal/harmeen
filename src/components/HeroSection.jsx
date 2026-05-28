@@ -39,8 +39,8 @@ export default function HeroSection() {
           transition={{ duration: 1, delay: 0.4 }}
           className="text-5xl md:text-7xl lg:text-8xl font-serif text-brand-light mb-8 leading-tight"
         >
-          Harmain <br />
-          <span className="text-3xl md:text-5xl lg:text-6xl gold-gradient-text block mt-4 flex">
+          Harmeen <br />
+          <span className="text-3xl md:text-5xl lg:text-6xl gold-gradient-text mt-4 flex whitespace-pre">
             {/* Green */}
             <motion.span
               initial={{ opacity: 0, y: 10 }}
@@ -79,6 +79,7 @@ export default function HeroSection() {
             </motion.span>
             {/* Space */}
             <motion.span
+              className="mx-2"
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.3, delay: 1.3 }}
@@ -116,6 +117,7 @@ export default function HeroSection() {
             </motion.span>
             {/* Space */}
             <motion.span
+              className="mx-2"
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.3, delay: 1.9 }}
